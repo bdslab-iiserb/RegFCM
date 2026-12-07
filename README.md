@@ -94,7 +94,7 @@ For a quick test on a small subset, add `--n_subjects 10`.
 
 All key parameters can be changed from the command line without editing any code.
 
-**BrainWeb parameters:**
+**Parameters for BrainWeb Data:**
 
 | Argument | Paper value | What it controls |
 |----------|-------------|-----------------|
@@ -113,7 +113,7 @@ python run_brainweb.py \
     --alpha 2.5 --beta 0.075 --lambda_s 1.0
 ```
 
-**BraTS 2021 parameters:**
+**Parameters for BraTS 2021 Data:**
 
 | Argument | Paper value | What it controls |
 |----------|-------------|-----------------|
